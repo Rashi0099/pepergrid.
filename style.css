@@ -1,0 +1,144 @@
+*{
+    margin: 0;
+    padding: 0;
+
+}
+
+
+.nave1{
+    width: 100%;
+    height: 135px;
+    background-color: black;
+    display: flex;
+}
+.logo-img{
+    
+    width: 122px;
+    height: 28px;
+    position: absolute;
+    padding-top: 72px;
+    padding-left: 150px;
+
+}
+
+.nave1 ul{
+    position: absolute;
+   display: flex;
+   color: #fff;
+   gap: 32px;
+   padding-top:79px;
+   padding-left: 327px;
+   list-style-type: none;
+   cursor: pointer;
+}
+.nave2{
+    width:100%;
+    height:30px;
+    background-color: rgb(8, 9, 9);
+   border-bottom: 1px solid gray;
+   justify-content: center;
+    align-items: center;
+    display: flex;
+   font-size: 13px;
+   
+}.nave2 p{
+    color: #fff;
+}
+.div-img{
+    height:1100px;
+    width: 78%;
+    margin-left: 167px;
+    margin-top: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content:space-between;
+
+}
+.img{
+    width: 31%;
+    height:349px;  
+}
+.div-profle{
+    width: 100%;
+    height:550px;
+    display: flex;
+    margin-top: 40px;
+}
+.div-profle-1{
+    width: 400px;
+    height: 520px;
+    margin-left: 150px;
+
+}.img1{
+    width: 100%;
+    height: 100%;
+}.div-profle-2{
+    width: 500px;
+    height: 155px;
+    margin-left: 43px;
+    margin-top: 91px;
+    flex-direction: column;
+    justify-content: space-around;
+    display: flex;
+    
+
+}button{
+   align-self:flex-start;
+    width: 125px;
+    height: 36px;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+   
+}button:hover{
+  transform: scale(1.05);
+
+
+}.closingdiv{
+    background-color: black;
+    width: 100%;
+    height: 515px;
+    margin-top: 71px;
+    
+    
+
+}
+
+.cl-1{
+    color: #a8a4a4;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    text-decoration:underline;
+
+}.close-text{
+    padding-top: 30px;
+}
+.cl-2{
+    background-color:black ;
+    width: 100%;
+    height:120px;
+    margin-top: 194px;
+    border-top: 0.5px solid rgb(38, 37, 37);
+    display: flex;
+    align-items:center;
+}
+.h4{
+    width:350px;
+    height: 29px;
+    color: #878282;
+    padding-left:146px;
+    font-size: small;
+    margin-top: 14px;
+}
+
+    
+    
+.last{
+    display: flex;
+    color: #8a8787;
+    gap: 20px;
+    font-size: small;
+    margin-left: -65px;
+
+}
